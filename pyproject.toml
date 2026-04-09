@@ -1,0 +1,27 @@
+[project]
+name = "infplot"
+version = "0.1.0"
+description = "Interaktive, performante Plots: Plotly-API-Ideen auf egui/Rust"
+readme = "README.md"
+authors = [
+    { name = "bebauke", email = "bernhardb16@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+infplot-doctor = "infplot.doctor:main"
+
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[tool.maturin]
+python-source = "src"
+module-name = "infplot._core"
+manifest-path = "rust-core/Cargo.toml"
+
+[dependency-groups]
+dev = [
+    "maturin>=1.12.6",
+]

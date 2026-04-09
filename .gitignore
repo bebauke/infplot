@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Rust build outputs
+rust-core/target/
+
+# temp projects used during local testing
+tmp_project*/
+
+# infplot runtime data (strukturelle Versionen bleiben trackbar)
+.infplot/plotdata/

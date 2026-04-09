@@ -1,0 +1,6 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "uv": true,
+        "h:/infplot/.venv/Scripts/python.exe": true
+    }
+}
